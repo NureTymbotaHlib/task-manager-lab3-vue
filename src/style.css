@@ -1,0 +1,41 @@
+*, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+:root {
+  --bg:        #0e0e1a;
+  --surface:   #16162a;
+  --surface-2: #1e1e36;
+  --border:    #2a2a4a;
+  --text:      #e0e0f0;
+  --text-muted:#7070a0;
+  --accent:    #5b7ef8;
+  --accent-hover: #4a6de0;
+  --danger:    #e74c3c;
+  --warning:   #f39c12;
+  --success:   #2ecc71;
+  --radius:    8px;
+}
+
+body {
+  background: var(--bg);
+  color: var(--text);
+  font-family: 'Segoe UI', Arial, sans-serif;
+  min-height: 100vh;
+}
+
+.container {
+  max-width: 900px;
+  margin: 0 auto;
+  padding: 24px 16px;
+}
+
+button { cursor: pointer; border: none; font-family: inherit; }
+input, select, textarea { font-family: inherit; }
+a { text-decoration: none; color: inherit; }
+
+/* Page transition animations */
+.page-enter-active,
+.page-leave-active {
+  transition: opacity 0.2s ease, transform 0.2s ease;
+}
+.page-enter-from { opacity: 0; transform: translateY(8px); }
+.page-leave-to  { opacity: 0; transform: translateY(-8px); }
